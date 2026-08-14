@@ -1,0 +1,41 @@
+﻿# Spring Boot
+MediPulse-Backend/target/
+MediPulse-Backend/.classpath
+MediPulse-Backend/.project
+MediPulse-Backend/.settings/
+
+# React
+medipulse-frontend/node_modules/
+medipulse-frontend/dist/
+medipulse-frontend/build/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Eclipse / STS workspace
+.metadata/
+**/.metadata/
+
+# Archives / backups
+*.rar
+*.zip
+
+# Archive files
+*.rar
+*.zip

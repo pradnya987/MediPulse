@@ -1,0 +1,31 @@
+@media print {
+
+    .no-print,
+    .btn,
+    nav,
+    aside {
+        display: none !important;
+    }
+
+    #prescription-print {
+        box-shadow: none !important;
+        border: none !important;
+    }
+
+    .card-header {
+        background: white !important;
+        color: black !important;
+        border-bottom: 2px solid black;
+    }
+
+    table,
+    th,
+    td {
+        border: 1px solid black !important;
+    }
+
+    table {
+        border-collapse: collapse;
+        width: 100%;
+    }
+}
